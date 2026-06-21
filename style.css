@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #2563eb
+    );
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:900;
+    letter-spacing:4px;
+    text-shadow:
+        0 0 10px #fff,
+        0 0 20px #60a5fa,
+        0 0 40px #60a5fa;
+    animation:glow 2s infinite alternate;
+}
+
+.subtitle{
+    margin-top:15px;
+    font-size:1.5rem;
+    color:#dbeafe;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:#facc15;
+    color:#111827;
+    font-size:1rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.card{
+    width:85%;
+    max-width:900px;
+    margin:30px auto;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(255,255,255,0.1);
+    animation:fadeUp 1s ease;
+}
+
+.card h2{
+    margin-bottom:20px;
+    color:#fde68a;
+}
+
+.card p,
+.card li{
+    line-height:1.8;
+    font-size:1.1rem;
+    list-style:none;
+}
+
+.popup{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:white;
+    color:#1e3a8a;
+    padding:30px;
+    border-radius:20px;
+    width:80%;
+    max-width:500px;
+    display:none;
+    font-weight:bold;
+    box-shadow:0 0 30px rgba(0,0,0,0.3);
+}
+
+@keyframes glow{
+    from{
+        text-shadow:
+        0 0 10px white,
+        0 0 20px #60a5fa;
+    }
+    to{
+        text-shadow:
+        0 0 20px white,
+        0 0 40px #60a5fa,
+        0 0 60px #60a5fa;
+    }
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.particles{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,.2) 2px, transparent 2px),
+    radial-gradient(circle at 80% 30%, rgba(255,255,255,.2) 2px, transparent 2px),
+    radial-gradient(circle at 40% 80%, rgba(255,255,255,.2) 2px, transparent 2px);
+    pointer-events:none;
+}
